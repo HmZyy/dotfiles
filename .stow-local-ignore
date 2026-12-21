@@ -1,0 +1,10 @@
+# Stow's defaults (replaced as soon as this file exists)
+\.git
+\.gitignore
+\.gitmodules
+\.stow-local-ignore
+^/README.*
+^/LICENSE.*
+^/COPYING
+# Old HyDE / i3 setup, kept for reference only
+^/legacy
